@@ -17,8 +17,9 @@
 }
 
 .hero-gallery-nav a[aria-current="page"] {
-  color: #1c1c1c;
-  text-decoration: none;
+  color: #1d4ed8;
+  font-weight: 700;
+  text-decoration: underline;
 }
 
 .hero-gallery-nav a:focus-visible {
