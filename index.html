@@ -10,14 +10,8 @@
     <meta name="description" content="Portfolio of Eduardo Oliveira, a front-end developer creating accessible, responsive and human-friendly web interfaces.">
     <link rel="canonical" href="https://eduoliver93.github.io/">
 
-    <!-- Google Tag Manager / gtag -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M9B9HF5H"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
-    
+    <link rel="stylesheet" href="assets/css/cookie-consent.css">
+
     <!-- Link to Tailwind CSS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
@@ -516,11 +510,6 @@
 
 <body>
 
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9B9HF5H"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-
 <!-- Navbar: replaces the empty <nav> in the starter page.
      Copy JS too: the script opens and closes the menu on phones. -->
 <!-- aria-current="page" marks the link to the page you are on.
@@ -654,10 +643,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="site-footer-bottom bg-slate-900">
         <p class="text-slate-300">Copyright © 2026 Eduardo Oliveira. All rights reserved.</p>
+        <button type="button" class="cookie-settings-button text-sky-300 hover:text-sky-100" data-cookie-settings>Cookie settings</button>
     </div>
 </footer>
 
+<aside class="cookie-consent" data-cookie-banner hidden role="dialog" aria-labelledby="cookie-consent-title">
+    <div class="cookie-consent__copy">
+        <h2 id="cookie-consent-title">Your privacy choices</h2>
+        <p>Allow optional analytics to help me understand how visitors use this portfolio. Analytics stays off unless you accept. Read the <a href="privacy.html">privacy notice</a>.</p>
+    </div>
+    <div class="cookie-consent__actions">
+        <button type="button" class="cookie-consent__button cookie-consent__button--secondary" data-cookie-reject>Reject analytics</button>
+        <button type="button" class="cookie-consent__button cookie-consent__button--primary" data-cookie-accept>Accept analytics</button>
+    </div>
+</aside>
+
 <script src="assets/js/menus.js"></script>
+<script src="assets/js/cookie-consent.js"></script>
 
 </body>
 </html>

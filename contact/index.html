@@ -9,13 +9,6 @@
 	<meta name="description" content="Contact Eduardo Oliveira to discuss a web design or front-end development project.">
     <link rel="canonical" href="https://eduoliver93.github.io/contact/">
 
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M9B9HF5H"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
-    
     <!-- Link to Tailwind CSS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
@@ -374,9 +367,6 @@
 
 <body>
 
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9B9HF5H"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-
     <!-- Navbar: replaces the empty <nav> in the starter page.
      Copy JS too: the script opens and closes the menu on phones. -->
 <!-- aria-current="page" marks the link to the page you are on.
@@ -418,18 +408,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="form-split-text">
             <h2 class="text-sky-300">Contact form</h2>
             <p class="text-slate-300">Drop me a message and I will get back to you within one working day.</p>
-            <form id="email-form" method="post" action="mailto:82895@student.dorset-college.ie" enctype="text/plain" class="form-split-form">
+            <form id="email-form" method="post" action="https://formsubmit.co/82895@student.dorset-college.ie" class="form-split-form">
+                <input type="hidden" name="_subject" value="Portfolio contact form">
+                <input type="hidden" name="_template" value="table">
                 <div class="form-split-row">
                     <label for="full_name" class="text-white">Full Name</label>
                     <input type="text" name="full_name" id="full_name" autocomplete="name" required class="form-split-field border rounded-lg bg-slate-800 text-white border-sky-300 focus:outline-sky-400">
                 </div>
                 <div class="form-split-row">
                     <label for="email_address" class="text-white">Email</label>
-                    <input type="email" name="email_address" id="email_address" autocomplete="email" required class="form-split-field border rounded-lg bg-slate-800 text-white border-sky-300 focus:outline-sky-400">
+                    <input type="email" name="email" id="email_address" autocomplete="email" required class="form-split-field border rounded-lg bg-slate-800 text-white border-sky-300 focus:outline-sky-400">
                 </div>
                 <div class="form-split-row">
                     <label for="form_message" class="text-white">How can I help you?</label>
-                    <textarea name="form_message" id="form_message" rows="3" required class="form-split-field border rounded-lg bg-slate-800 text-white border-sky-300 focus:outline-sky-400"></textarea>
+                    <textarea name="message" id="form_message" rows="3" required class="form-split-field border rounded-lg bg-slate-800 text-white border-sky-300 focus:outline-sky-400"></textarea>
                 </div>
                 <div class="form-split-footer">
                     <button type="submit" class="form-split-button rounded-lg bg-sky-300 text-slate-900 hover:bg-sky-200">
@@ -438,7 +430,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </button>
                 </div>
             </form>
-            <p class="mt-4 text-sm text-slate-400">Submitting this form opens your email app with the message ready to send.</p>
+            <p class="mt-4 text-sm text-slate-400">FormSubmit forwards your name, email and message to my inbox. The first submission requires me to activate the form from the confirmation email.</p>
         </div>
 
         <div class="form-split-media">
