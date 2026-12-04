@@ -1,81 +1,141 @@
 <!DOCTYPE html>
-<html lang="en"><head>    <!-- Eduardo Santos de Oliveira 82895 -->
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduardo Oliveira | Portfolio Project | Snazzy Fashions</title>
-    <meta name="description" content="Fashions you will love at prices you can afford. Look great. Feel fantastic.">
-
-	<!-- Preload large image -->
-    <link rel="preload" href="assets/videos/hero-still.jpg" as="image"> 
-
-	<!-- Stylesheets -->
+<html lang="en">
+<head>
+    <!-- Eduardo Santos de Oliveira 82895 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore hats, scarves, t-shirts and footwear in the Super Snazzy fashion portfolio project.">
+    <meta name="theme-color" content="#153d32">
+    <title>Eduardo Santos de Oliveira 82895 | Portfolio Project | Snazzy Fashion</title>
+    <link rel="canonical" href="https://eduoliver93.github.io/portfolio/fashion/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="assets/videos/hero-still.jpg">
     <link rel="stylesheet" href="assets/css/custom.css">
-
 </head>
-
-
 <body>
-
-
-    <!-- header starts here -->
-    <header class="theme-dark hero-bg text-center-desktop text-center-mobile desktop-min-height-90vh">
-        <div class="container-text">
-            <h1 class="text-shadow">SUPER SNAZZY</h1>
-            <h2 class="text-shadow">Fashions you will love at prices you can afford.</h2>
+    <header class="hero" id="top">
+        <video class="hero__video" autoplay muted loop playsinline poster="assets/videos/hero-still.jpg" aria-hidden="true">
+            <source src="assets/videos/hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="hero__content">
+            <p class="eyebrow hero__eyebrow">Style for every day</p>
+            <h1>SUPER SNAZZY</h1>
+            <p class="hero__tagline">Fashions you will love at prices you can afford.</p>
+            <a class="button button--light" href="#collections">Discover the collections</a>
         </div>
-        <div class="container-media">
-                <video loop="" playsinline="" muted="" autoplay="" poster="assets/videos/hero-still.jpg" class="background-video" disablepictureinpicture="" preload="auto"><source src="assets/videos/hero-video.mp4" type="video/mp4"></video></div>
-
-        <div class="container-overlay"></div>
     </header>
 
-
-    <!-- main content with sections -->
     <main>
-        <section class="section-selector-1 w-820px text-center-desktop text-center-mobile theme-dark">
-            <h2>Only the best for you</h2>
-            <p class="bigger-desktop bigger-mobile">Welcome to Europe's number one fashion retailer. No one rivals our collection of hats, scarves, t-shirts, and footwear. And we place customer satisfaction at the heart of all we do.</p>
-        </section>
-
-
-        <section class="w-820px text-center-desktop text-center-mobile theme-dark section-selector-2">
-            <h2>Nice section heading</h2>
-            <p class="bigger-desktop bigger-mobile">Leverage agile frameworks to provide a robust synopsis for high level  overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition.</p>
-
-            <p class="bigger-desktop bigger-mobile">At the end of the day, going forward, a new paradigm that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints.</p>
-
-            <figure>
-                <img src="assets/img/scarves.jpg" alt="Collection of fashion scarves">
-            </figure>
-            <div class="container-btn">
-                <a href="#" class="btn btn-solid btn-pill">
-                    <span>Start free trial</span><i class="fas fa-arrow-right"></i>
-                </a>
+        <section class="deckhead" id="collections" aria-labelledby="deckhead-title">
+            <div class="container">
+                <p class="eyebrow">A little more you</p>
+                <h2 id="deckhead-title">Only the best for you</h2>
+                <p class="deckhead__copy">Find fresh finishing touches and everyday favourites, thoughtfully brought together to make getting dressed feel effortless.</p>
+                <nav aria-label="Browse fashion collections">
+                    <ul class="collection-nav">
+                        <li><a href="#hats">Hats</a></li>
+                        <li><a href="#scarves">Scarves</a></li>
+                        <li><a href="#t-shirts">T-shirts</a></li>
+                        <li><a href="#footwear">Footwear</a></li>
+                        <li><a href="#happy-customers">Our promise</a></li>
+                    </ul>
+                </nav>
             </div>
         </section>
 
-        <section class="w-820px text-center-desktop text-center-mobile theme-dark section-selector-2">
-            <h2>Nice section heading</h2>
-            <p class="bigger-desktop bigger-mobile">Leverage agile frameworks to provide a robust synopsis for high level  overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition.</p>
-
-            <p class="bigger-desktop bigger-mobile">At the end of the day, going forward, a new paradigm that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints.</p>
-
-            <figure>
-                <img src="assets/img/footwear.jpg" alt="Fashion footwear collection">
-            </figure>
-            <div class="container-btn">
-                <a href="#" class="btn btn-solid btn-pill">
-                    <span>Start free trial</span><i class="fas fa-arrow-right"></i>
-                </a>
+        <section class="product product--mist" id="hats" aria-labelledby="hats-title">
+            <div class="container product__inner">
+                <p class="eyebrow">01 / Accessories</p>
+                <h2 id="hats-title">Hats</h2>
+                <p>Top off your look with an easy everyday cap or a standout piece for the season. Our edit brings together relaxed shapes and versatile colours for all kinds of plans.</p>
+                <p>From casual weekends to a day out in the sun, find a style that feels like you.</p>
+                <figure class="product__image">
+                    <img src="assets/img/hat.jpg" alt="Selection of hats and caps" loading="lazy">
+                </figure>
+                <a class="button" href="https://www.amazon.ie/s?k=fashion+hats" target="_blank" rel="noopener noreferrer">Shop hats</a>
             </div>
         </section>
 
-        <section></section>
-        <section></section>
-        <section></section>
+        <section class="product product--white" id="scarves" aria-labelledby="scarves-title">
+            <div class="container product__inner">
+                <p class="eyebrow">02 / Accessories</p>
+                <h2 id="scarves-title">Scarves</h2>
+                <p>Add a soft layer or a little colour with a scarf for every season. Explore lightweight pieces for brighter days and cosy textures for cooler weather.</p>
+                <p>Printed, woven or simply timeless, the right scarf makes an outfit your own.</p>
+                <figure class="product__image">
+                    <img src="assets/img/scarves.jpg" alt="Colourful collection of fashion scarves" loading="lazy">
+                </figure>
+                <a class="button" href="https://www.amazon.ie/s?k=fashion+scarves" target="_blank" rel="noopener noreferrer">Shop scarves</a>
+            </div>
+        </section>
 
+        <section class="product product--mist" id="t-shirts" aria-labelledby="t-shirts-title">
+            <div class="container product__inner">
+                <p class="eyebrow">03 / Everyday favourites</p>
+                <h2 id="t-shirts-title">T-shirts</h2>
+                <p>Make room for the tees you reach for again and again. This collection celebrates easy fits, expressive prints and comfortable styles that work from morning to evening.</p>
+                <p>Keep it simple or let a favourite design do the talking.</p>
+                <figure class="product__image">
+                    <img src="assets/img/tee-shirts.jpg" alt="Graphic t-shirts in a range of designs" loading="lazy">
+                </figure>
+                <a class="button" href="https://www.amazon.ie/s?k=graphic+t-shirts" target="_blank" rel="noopener noreferrer">Shop t-shirts</a>
+            </div>
+        </section>
+
+        <section class="product product--white" id="footwear" aria-labelledby="footwear-title">
+            <div class="container product__inner">
+                <p class="eyebrow">04 / Step out</p>
+                <h2 id="footwear-title">Footwear</h2>
+                <p>Find a pair to carry you through the day, from laid-back trainers to polished shoes for a special occasion. Explore shapes and styles for every kind of plan.</p>
+                <p>Comfort meets character in a collection made for wherever you are going.</p>
+                <figure class="product__image">
+                    <img src="assets/img/footwear.jpg" alt="Assortment of fashionable footwear" loading="lazy">
+                </figure>
+                <a class="button" href="https://www.amazon.ie/s?k=fashion+footwear" target="_blank" rel="noopener noreferrer">Shop footwear</a>
+            </div>
+        </section>
+
+        <section class="promise" id="happy-customers" aria-labelledby="promise-title">
+            <div class="container">
+                <p class="eyebrow">The Super Snazzy difference</p>
+                <h2 id="promise-title">Happy customers</h2>
+                <p class="promise__intro">Great style is just the beginning. A thoughtful shopping experience should feel easy at every step.</p>
+                <div class="promise__grid">
+                    <article>
+                        <h3>Fast delivery</h3>
+                        <p>Clear delivery options help you know what to expect.</p>
+                    </article>
+                    <article>
+                        <h3>Fair prices</h3>
+                        <p>Discover expressive style at approachable prices.</p>
+                    </article>
+                    <article>
+                        <h3>Easy returns</h3>
+                        <p>Simple, straightforward returns take the stress out of shopping.</p>
+                    </article>
+                    <article>
+                        <h3>We listen</h3>
+                        <p>Your feedback helps shape a better experience for everyone.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
 
-</body></html>
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <p>Super Snazzy — a fashion portfolio project by Eduardo Oliveira.</p>
+            <nav aria-label="Portfolio links">
+                <a href="../../index.html">Home</a>
+                <a href="../index.html">Portfolio</a>
+                <a href="../../contact/index.html">Contact</a>
+                <a href="https://www.instagram.com/eduoliverfit" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </nav>
+            <p class="site-footer__note">Shop buttons open demonstration searches on Amazon.ie. This portfolio page does not process orders or use affiliate links.</p>
+        </div>
+    </footer>
+</body>
+</html>
