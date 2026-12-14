@@ -1,0 +1,11 @@
+Add separate H1 and H2 text-effect groups.
+
+For each heading, add a “Serif font” checkbox. Unchecked uses Tailwind font-sans; checked uses font-serif. Both are unchecked by default. Apply these through named classes with @apply in the shared hero stylesheet.
+
+For each heading, add a native range slider labelled “Letter spacing”. Use a minimum of -0.05em, a maximum of 0.10em and a step of 0.005em. Default H1 to -0.05em and H2 to -0.025em.
+
+Display the current value with its em unit beside each slider. Update the preview immediately while dragging. Store numeric slider values in the settings object.
+
+Apply letter spacing through heading-specific CSS rules in a dedicated style element in the head. Include those rules in exported HTML; do not use inline styles.
+
+Disable H2 effect controls when the subheading is hidden. Preserve their settings and the edited heading text when it is restored.

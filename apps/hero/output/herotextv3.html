@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Eduardo Santos de Oliveira 82895 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Short, unique description of web page. Often used as the snippet shown in search results. About 120 characters is ideal."
+  >
+  <title>Hero Block</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+
+    /* Generate the complete Tailwind colour palette. */
+
+    @source inline("bg-{slate,gray,zinc,neutral,stone,red,orange,amber,yellow,lime,green,emerald,teal,cyan,sky,blue,indigo,violet,purple,fuchsia,pink,rose}-{50,100,200,300,400,500,600,700,800,900,950}");
+    @source inline("bg-black bg-white");
+
+    .hero {
+      @apply w-full flex items-center px-6 py-16 transition-colors;
+    }
+
+    .hero-content {
+      @apply w-full max-w-5xl mx-auto;
+    }
+
+    .hero-light {
+      @apply bg-slate-50;
+    }
+
+    .hero-dark {
+      @apply bg-slate-900;
+    }
+
+    .hero h1 {
+      @apply text-5xl md:text-7xl font-bold tracking-tight mb-6;
+    }
+
+    .hero h2 {
+      @apply text-xl md:text-2xl font-medium leading-relaxed max-w-3xl;
+    }
+
+    .hero-centre {
+      @apply text-center;
+    }
+
+    .hero-centre .hero-content {
+      @apply mx-auto;
+    }
+
+    .hero-centre h2 {
+      @apply mx-auto;
+    }
+
+    .hero-min-height {
+      @apply min-h-[70vh];
+    }
+
+    .hero-h1-serif h1 {
+      @apply font-serif;
+    }
+
+    .hero-h2-serif h2 {
+      @apply font-serif;
+    }
+
+  </style>
+
+  <style>
+    
+        .hero h1 {
+          letter-spacing: -0.05em;
+        }
+
+        .hero h2 {
+          letter-spacing: -0.025em;
+        }
+      
+  </style>
+
+  <style>
+    
+        .hero {
+          background-color: var(--color-red-500) !important;
+        }
+
+        .hero h1 {
+          color: var(--color-orange-200) !important;
+        }
+
+        .hero h2 {
+          color: var(--color-gray-50) !important;
+        }
+      
+  </style>
+
+</head>
+
+<body>
+
+  <section class="hero hero-light hero-min-height">
+    <div class="hero-content">
+      <h1>Eduardo Oliveira</h1>
+      <h2>Web/Front-end User Interface (aka UI) Developer/Engineer</h2>
+    </div>
+  </section>
+
+</body>
+</html>
