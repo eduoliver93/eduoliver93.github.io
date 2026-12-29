@@ -1,0 +1,96 @@
+/* Shared finishing styles for the five project hero examples. */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+header {
+  overflow: hidden;
+}
+
+header .text {
+  width: min(100%, 46rem);
+}
+
+header h1 {
+  text-wrap: balance;
+}
+
+header h2 {
+  text-wrap: balance;
+  opacity: 0.9;
+}
+
+header p {
+  line-height: 1.75;
+  opacity: 0.84;
+  text-wrap: pretty;
+}
+
+.btn {
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 999px;
+  padding: 0.9rem 1.55rem;
+  box-shadow: 0 0.5rem 1.4rem rgb(0 0 0 / 14%);
+  transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.8rem 1.8rem rgb(0 0 0 / 20%);
+}
+
+.btn:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.btn-primary {
+  font-weight: 700;
+}
+
+header h2 + .btn {
+  margin-top: 1.5rem;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  box-shadow: none;
+}
+
+.btn-secondary:hover {
+  background: rgb(127 127 127 / 12%);
+  box-shadow: 0 0.5rem 1.2rem rgb(0 0 0 / 10%);
+}
+
+header img {
+  padding: 0;
+  border-radius: 0;
+}
+
+@media (max-width: 800px) {
+  header .text {
+    width: 100%;
+  }
+
+  header img {
+    padding: 0;
+  }
+
+  .btn {
+    margin: 0.25rem 0.35rem 0.25rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+
+  .btn:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,50 @@
+body { font-family: 'Manrope', sans-serif; }
+
+:focus-visible { outline: 3px solid #7be0c3; outline-offset: 3px; }
+
+.theme-dark {
+    background-color: #123d36 !important;
+    color: #f8fafc !important;
+}
+
+.theme-dark h1,
+.theme-dark h2,
+.theme-dark h3 { color: #f8fafc; }
+
+.site-nav-brand,
+.site-footer-brand {
+    color: #e2e8f0;
+    background: #0b252a;
+}
+
+.site-nav-brand { padding: 1rem 1.5rem; }
+
+.site-nav-brand-inner {
+    display: flex;
+    max-width: 72rem;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.site-nav-brand img { display: block; width: auto; height: 2.5rem; }
+
+.site-nav-brand-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+
+.site-nav-brand-links a { color: #e2e8f0; font-weight: 600; text-decoration: none; }
+.site-nav-brand-links a:hover { color: #7be0c3; }
+
+.site-footer-brand { padding: 2rem 1rem; text-align: center; font-size: .875rem; }
+.site-footer-brand a { color: #7be0c3; }
+
+header h1 { font-size: var(--font-size-xxxl); }
+
+
+.section-selector-1 { background-color: var(--trend-700) }
+.section-selector-1 > .badge span { 
+    color: var(--white-000);
+    background-color: #0b252a;
+    text-transform: uppercase
+}
