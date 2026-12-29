@@ -1,0 +1,79 @@
+html body {
+    font-family: "Manrope", sans-serif !important;
+}
+
+html body h1,
+html body h2,
+html body h3,
+html body h4,
+html body h5,
+html body h6 {
+    font-family: "DM Sans", sans-serif !important;
+}
+
+:root {
+    --brand-deep: #081e1b;
+    --brand-ink: #0b252a;
+    --brand-panel: #123d36;
+    --brand-accent: #7be0c3;
+    --brand-accent-light: #a7f3d0;
+}
+
+:focus-visible {
+    outline: 3px solid var(--brand-accent);
+    outline-offset: 3px;
+}
+
+/* Shared deep-teal, mint and slate palette across the main site. */
+[class~="bg-slate-950"], [class~="bg-black"] { background-color: var(--brand-deep) !important; }
+[class~="bg-slate-900"] { background-color: var(--brand-ink) !important; }
+[class~="bg-slate-800"], [class~="bg-slate-700"] { background-color: var(--brand-panel) !important; }
+[class~="bg-sky-950"] { background-color: var(--brand-panel) !important; }
+[class~="bg-sky-300"] { background-color: var(--brand-accent) !important; }
+[class~="text-sky-300"], [class~="text-sky-500"], [class~="text-blue-400"] { color: var(--brand-accent) !important; }
+[class~="text-sky-200"] { color: var(--brand-accent-light) !important; }
+[class~="text-slate-900"], [class~="text-slate-950"] { color: var(--brand-deep) !important; }
+[class~="border-sky-300"] { border-color: var(--brand-accent) !important; }
+[class~="border-slate-800"], [class~="border-slate-700"] { border-color: #244b43 !important; }
+[class~="hover:bg-sky-200"]:hover { background-color: var(--brand-accent-light) !important; }
+[class~="hover:bg-sky-500"]:hover { background-color: #34b98c !important; }
+[class~="hover:text-sky-100"]:hover, [class~="hover:text-sky-200"]:hover { color: #d1fae5 !important; }
+[class~="hover:text-sky-500"]:hover { color: #34b98c !important; }
+[class~="hover:border-sky-200"]:hover { border-color: var(--brand-accent-light) !important; }
+
+.hero-home {
+    background: linear-gradient(145deg, #123d36 0%, #0b252a 60%, #081e1b 100%) !important;
+}
+
+/* Shared navigation layout, including the Store page. */
+.site-nav { position: relative; z-index: 50; width: 100%; }
+.site-nav-bar { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 2rem; padding: 1rem 2rem; }
+.site-nav-logo { display: block; flex-shrink: 0; }
+.site-nav-logo img { display: block; width: auto; height: 2.5rem; }
+.site-nav-toggle { display: inline-flex; width: 2.75rem; height: 2.75rem; cursor: pointer; align-items: center; justify-content: center; border-radius: .375rem; }
+.site-nav-toggle svg { width: 1.75rem; height: 1.75rem; }
+.site-nav-icon-close, .site-nav-open .site-nav-icon-open { display: none; }
+.site-nav-open .site-nav-icon-close { display: block; }
+.site-nav-menu { position: absolute; top: 100%; right: 0; left: 0; display: none; flex-direction: column; padding: .5rem 2rem 1.5rem; box-shadow: 0 10px 15px -3px rgb(0 0 0 / .15); }
+.site-nav-open .site-nav-menu { display: flex; }
+.site-nav-link { display: block; padding: .75rem 0; color: #f8fafc !important; font-size: 1.125rem; font-weight: 500; transition: color .2s; }
+.site-nav-link:hover { color: #ffffff !important; }
+.site-nav-link[aria-current="page"] { color: var(--brand-accent) !important; font-weight: 600; }
+.site-nav-button { display: inline-flex; align-items: center; justify-content: center; margin-top: .75rem; border: 2px solid transparent; padding: .5rem 1.25rem; font-size: 1rem; font-weight: 600; transition: color .2s, background-color .2s; }
+.site-nav-toggle:focus-visible, .site-nav-logo:focus-visible, .site-nav-link:focus-visible, .site-nav-button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+@media (min-width: 48rem) {
+    .site-nav-bar { padding-right: 3rem; padding-left: 3rem; }
+    .site-nav-menu { padding-right: 3rem; padding-left: 3rem; }
+}
+
+@media (min-width: 64rem) {
+    .site-nav-toggle { display: none; }
+    .site-nav-menu { position: static; display: flex; flex-direction: row; align-items: center; gap: 2rem; padding: 0; box-shadow: none; }
+    .site-nav-link { padding: .5rem 0; }
+    .site-nav-button { margin-top: 0; }
+}
+
+@media (min-width: 80rem) {
+    .site-nav-bar { padding-right: 6rem; padding-left: 6rem; }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="40" viewBox="0 0 200 40" role="img" aria-labelledby="title">
+  <title id="title">EDU OLIVEIRA</title>
+  <text x="1" y="26" fill="#7be0c3" font-family="DM Sans, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.8">EDU</text>
+  <path d="M1 33h45l5-2" fill="none" stroke="#7be0c3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M59 12v17" fill="none" stroke="#315d53" stroke-width="1.5"/>
+  <text x="69" y="26" fill="#f8fafc" font-family="DM Sans, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="1.25">OLIVEIRA</text>
+</svg>
